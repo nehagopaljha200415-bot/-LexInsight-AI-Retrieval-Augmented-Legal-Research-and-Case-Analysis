@@ -1,5 +1,35 @@
+<<<<<<< HEAD
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env*.local
+backend/.env
+/backend/evaluation/*.jsonl
+
+# Common ignores
+node_modules/
+.next/
+backend/data/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+/-LexInsight-AI-Retrieval-Augmented-Legal-Research-and-Case-Analysis/
+=======
 # Object file
 *.o
 
 # Ada Library Information
 *.ali
+>>>>>>> a224afd985e1686981e49c53a62a3fe24f493744
