@@ -1,0 +1,618 @@
+[
+  {
+    "id": "3e97bc0f-8ff5-4c66-a245-4b3185460802",
+    "occurredAt": "2026-10-08T17:19:51.474961+00:00",
+    "kind": "search",
+    "query": "Section 73 Indian Contract Act damages",
+    "mode": "keyword",
+    "resultCount": 10
+  },
+  {
+    "id": "b0f030e6-738f-407d-bc0e-db8470142881",
+    "occurredAt": "2026-10-08T17:20:03.117291+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "1fb70332-3086-484c-b473-d08c9d6da926",
+    "occurredAt": "2026-10-08T17:20:38.467546+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "f4e250fd-7c7a-422f-a0cc-501d38c644c7",
+    "occurredAt": "2026-10-08T17:22:59.182608+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "0178a47f-a3f6-47d2-bb18-8610bed2fd55",
+    "occurredAt": "2026-10-08T17:23:48.201552+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "3107625b-5041-43ab-8bbb-611ec4a93ff1",
+    "occurredAt": "2026-10-08T17:23:52.030307+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "68644ab4-1cda-45b1-9060-17316a30616f",
+    "occurredAt": "2026-10-08T17:24:10.967536+00:00",
+    "kind": "search",
+    "query": "Article 21 privacy",
+    "mode": "keyword",
+    "resultCount": 10
+  },
+  {
+    "id": "5568530c-8cea-4fe0-9e9c-1227a288eebf",
+    "occurredAt": "2026-10-08T17:25:31.421509+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 10
+  },
+  {
+    "id": "78a28e61-705d-4d86-9f57-deb1edf7dfa0",
+    "occurredAt": "2026-10-08T17:26:14.569256+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "79d92ece-6c66-4462-960e-19167c1f977b",
+    "occurredAt": "2026-10-08T17:26:30.359887+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "afde2876-e33b-49c5-a05a-549795e144a3",
+    "occurredAt": "2026-10-25T14:14:38.532385+00:00",
+    "kind": "search",
+    "query": "Article 21 privacy",
+    "mode": "keyword",
+    "resultCount": 11
+  },
+  {
+    "id": "f8b19a67-8cde-47e8-842e-5641cd84b822",
+    "occurredAt": "2026-10-25T14:16:33.684987+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "7b3c05d8-0038-4bc3-8229-fd1a95f4c485",
+    "occurredAt": "2026-10-25T14:16:55.225505+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "e5f83a10-66dd-4fff-915b-23e3683f70b0",
+    "occurredAt": "2026-10-25T14:17:08.094803+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "4edc3661-9dec-40e5-9636-aeeca6f6d1b3",
+    "occurredAt": "2026-10-25T14:17:28.610978+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "a692f72f-44a4-46c0-a19b-2abf7b30f7b6",
+    "occurredAt": "2026-10-25T14:17:50.327433+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "0132dd72-eaa6-43e3-98a1-1f0f443186c9",
+    "occurredAt": "2026-10-25T14:18:13.065115+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "2afe5636-6b28-4461-87f3-5d5ed78e8f29",
+    "occurredAt": "2026-10-25T14:18:33.324251+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "6e0e816e-5b0d-4487-b255-05a24a610c1e",
+    "occurredAt": "2026-10-25T14:19:11.753934+00:00",
+    "kind": "document",
+    "documentId": "232602",
+    "documentName": "Sunkara Satyanarayana vs State Of Andhra Pradesh, Home... on 15 October, 1999",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "16bcb7ef-2bc9-402a-af51-609322b8a031",
+    "occurredAt": "2026-10-28T16:03:47.362638+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "bafaf756-9ff2-42d1-9c97-ccbf777643cc",
+    "occurredAt": "2026-10-28T16:05:29.882649+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "26d0f9a6-3a3d-4e7f-a992-387a7e050f4a",
+    "occurredAt": "2026-10-28T16:05:58.629290+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "10933b2a-e739-4f48-b69e-0020f9689434",
+    "occurredAt": "2026-10-28T16:06:00.192485+00:00",
+    "kind": "search",
+    "query": "Section 73 Indian Contract Act damages",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "7cfb2263-9d72-4acb-9a95-6db707ead7af",
+    "occurredAt": "2026-10-28T16:06:07.793031+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "9e5a8542-b887-4371-8eeb-d0e5c3f79ffb",
+    "occurredAt": "2026-10-28T16:06:57.089211+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "79c7a25f-f069-46db-b0d0-0e7ee25ab6ce",
+    "occurredAt": "2026-10-28T16:30:54.756074+00:00",
+    "kind": "search",
+    "query": "murder case in aguste 2026",
+    "mode": "hybrid",
+    "resultCount": 2
+  },
+  {
+    "id": "a772b1e1-5166-4890-9580-b2d6ef3958c3",
+    "occurredAt": "2026-10-28T16:39:15.553103+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "2fb3ad74-a1ae-4037-9b6b-bc0a296ca844",
+    "occurredAt": "2026-10-28T16:40:06.642185+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "1acd1154-dc79-47f9-a926-15efd8ecb835",
+    "occurredAt": "2026-10-28T16:45:15.087971+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "37690337-32b9-484a-8a2e-03a1b8ccb167",
+    "occurredAt": "2026-10-28T17:59:21.237194+00:00",
+    "kind": "search",
+    "query": "Section 73 Indian Contract Act damages",
+    "mode": "keyword",
+    "resultCount": 12
+  },
+  {
+    "id": "ef4b83f1-a858-4754-bad5-6e8ada1b7f13",
+    "occurredAt": "2026-10-28T17:59:43.092220+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "258b19a4-b389-4ffd-8951-cbea32f8d3c0",
+    "occurredAt": "2026-10-28T18:00:24.420331+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "ce912c1a-5ab6-4f56-98b2-30d103575d2b",
+    "occurredAt": "2026-10-28T18:00:38.491373+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "65486fb9-0ace-4835-a74a-97a2630b3fd9",
+    "occurredAt": "2026-10-28T18:00:57.617116+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "5ecfaa32-bb53-4ab5-9bb8-9119f7f96c0f",
+    "occurredAt": "2026-10-28T18:01:14.853910+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "7c2b601d-40ee-490d-9f1b-81970f8954d7",
+    "occurredAt": "2026-10-28T18:01:35.898123+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "3cca81e0-4053-43e1-817a-64c47c134fde",
+    "occurredAt": "2026-10-28T18:01:48.423509+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "0e2426a8-0e66-4fef-bb6b-5322415a2d95",
+    "occurredAt": "2026-10-28T18:02:19.551594+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "ca9da962-8981-4e66-82cd-a6482e0cc511",
+    "occurredAt": "2026-10-28T18:02:31.141084+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "2a086dd8-a18c-4a4f-be82-f0511a419b45",
+    "occurredAt": "2026-10-28T18:08:24.662427+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "keyword",
+    "resultCount": 8
+  },
+  {
+    "id": "6f420906-21b0-454b-a9f9-a8bfd75bc1f8",
+    "occurredAt": "2026-10-28T18:11:48.432085+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "55984730-8d49-479d-bf50-2bf989c2e36a",
+    "occurredAt": "2026-10-28T18:14:11.747219+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "2a2fa2fa-e5b1-41ae-be63-8947e2b40717",
+    "occurredAt": "2026-10-28T18:14:11.989983+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "14a8c7fd-ab97-4f70-8a58-2a5804738043",
+    "occurredAt": "2026-10-28T18:14:12.872608+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "900fd54b-e042-4670-808a-fb86c8f917c4",
+    "occurredAt": "2026-10-28T18:14:14.029882+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "7af8aa91-2a70-46be-a45c-ff95799a33e3",
+    "occurredAt": "2026-10-28T18:14:16.721192+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "cce1360b-67d2-48dc-bc7f-a286aa86c030",
+    "occurredAt": "2026-10-28T18:14:17.466830+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "703e615c-bb85-4d2a-b47d-5aeb1c683171",
+    "occurredAt": "2026-10-28T18:14:18.358146+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "09e8b40c-92dc-4114-8a3c-81420900c0da",
+    "occurredAt": "2026-10-28T18:14:18.891594+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "451856f4-a10b-432c-96e2-5fcaad9faad3",
+    "occurredAt": "2026-10-28T18:14:19.080967+00:00",
+    "kind": "search",
+    "query": "muder case in 2026",
+    "mode": "hybrid",
+    "resultCount": 8
+  },
+  {
+    "id": "e348b36c-50eb-48ee-991b-0f1e9adf4662",
+    "occurredAt": "2026-10-28T18:14:19.859149+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "ba4a9be7-0868-45f2-8777-6e1d2f33d8e1",
+    "occurredAt": "2026-10-28T18:25:22.741263+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "79a4ba6b-2710-417d-be40-4c279e9aa114",
+    "occurredAt": "2026-10-28T18:25:22.749457+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "hybrid",
+    "resultCount": 12
+  },
+  {
+    "id": "64917d81-4c06-4e37-99ba-f349612e069c",
+    "occurredAt": "2026-10-28T18:29:48.528587+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "keyword",
+    "resultCount": 12
+  },
+  {
+    "id": "8a520e89-fec0-4065-94b3-61d87a543231",
+    "occurredAt": "2026-10-29T03:51:07.374751+00:00",
+    "kind": "search",
+    "query": "Section 73 Indian Contract Act damages",
+    "mode": "keyword",
+    "resultCount": 12
+  },
+  {
+    "id": "6e124122-cb65-4da9-8e80-5a76dd734ddd",
+    "occurredAt": "2026-10-29T03:52:30.212325+00:00",
+    "kind": "document",
+    "documentId": "173015163",
+    "documentName": "Bharat Aluminium Co vs Kaiser Aluminium Technical... on 6 September, 2012",
+    "sourceProvider": "Indian Kanoon API"
+  },
+  {
+    "id": "ffa6c6e4-d3ef-460d-a98d-f80101749e69",
+    "occurredAt": "2026-10-29T03:53:26.635676+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "5efe142d-cc73-4a72-87f0-5fdf0e245093",
+    "occurredAt": "2026-10-29T04:04:35.234011+00:00",
+    "kind": "search",
+    "query": "constitition law & right to life",
+    "mode": "keyword",
+    "resultCount": 14
+  },
+  {
+    "id": "d7b7efd0-9b2b-4afd-8aaa-ff21533dc430",
+    "occurredAt": "2026-10-29T04:05:30.081444+00:00",
+    "kind": "search",
+    "query": "environment  law & pulic trust",
+    "mode": "keyword",
+    "resultCount": 6
+  },
+  {
+    "id": "b1f23950-3308-4a35-8609-a5eaa974b69c",
+    "occurredAt": "2026-10-29T04:05:49.320068+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "b57727bc-1468-4ca1-87e6-dd4db9ee4c99",
+    "occurredAt": "2026-10-29T04:43:30.333853+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "65fc8aa9-0ae8-4389-ab58-e74158a3f586",
+    "occurredAt": "2026-10-29T04:44:40.648181+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "761fddae-8bfe-4e7f-8ea3-0d890394778d",
+    "occurredAt": "2026-10-29T04:47:13.564349+00:00",
+    "kind": "search",
+    "query": "envrionmental low & public trust",
+    "mode": "keyword",
+    "resultCount": 5
+  },
+  {
+    "id": "dc2053b3-0f97-4399-b099-1e12fc95dc4b",
+    "occurredAt": "2026-10-29T04:47:24.754889+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "cde5333d-ef9e-44b9-a505-98afc09b1b34",
+    "occurredAt": "2026-10-29T04:47:36.157292+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "50f61896-2c53-4154-ada2-f930f3bcf3c9",
+    "occurredAt": "2026-10-29T04:47:41.504460+00:00",
+    "kind": "document",
+    "documentId": "7337b414-6d52-4b0a-9e91-1d0c0ba74508",
+    "documentName": "Sunkara_Satyanarayana_vs_State_Of_Andhra_Pradesh_Home_on_15_October_1999",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "7edd33fd-391e-4a66-95f5-6703a5462af3",
+    "occurredAt": "2026-10-29T04:54:43.922648+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "5da095e4-9988-4b43-bb3f-355b01399eac",
+    "occurredAt": "2026-10-29T04:56:16.991073+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "e53741c8-1400-41c1-a0da-7307785a9666",
+    "occurredAt": "2026-10-29T04:56:41.325724+00:00",
+    "kind": "document",
+    "documentId": "e195fd75-3cdc-42a7-8bd2-0e2e8f7cdffd",
+    "documentName": "Deepa_Kalra_vs_Som_Nath_Kalra_And_Anr_on_19_February_2026",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "256c6c5a-dad4-454b-9ddf-dfce3595ffb9",
+    "occurredAt": "2026-10-29T04:57:54.249597+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "650cbcfb-73cb-4aca-b75a-c63f5deaa795",
+    "occurredAt": "2026-10-29T04:58:49.681725+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "keyword",
+    "resultCount": 13
+  },
+  {
+    "id": "02a8c655-dfc7-4677-b5d7-c23d9f29b9a3",
+    "occurredAt": "2026-10-29T04:58:49.714811+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "keyword",
+    "resultCount": 13
+  },
+  {
+    "id": "f362b41f-f58e-4da5-8a4b-5987ee618dac",
+    "occurredAt": "2026-10-29T04:58:51.020083+00:00",
+    "kind": "search",
+    "query": "specific performance",
+    "mode": "keyword",
+    "resultCount": 13
+  },
+  {
+    "id": "132e18dd-f553-423d-ac09-76fb87eec39c",
+    "occurredAt": "2026-10-29T05:00:52.830400+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "49dd6d9e-ade9-42f2-a78d-a09847a36af4",
+    "occurredAt": "2026-10-29T05:04:45.760028+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "b021e09e-c940-4895-9a17-5e64c8eb2a88",
+    "occurredAt": "2026-10-29T05:05:00.157136+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  },
+  {
+    "id": "9fa3ab8b-9841-40db-a02c-ef102f09d3a1",
+    "occurredAt": "2026-10-29T05:10:57.215085+00:00",
+    "kind": "document",
+    "documentId": "cd7aafcd-640b-4048-9377-79dfc760fe73",
+    "documentName": "Tofan_Singh_vs_The_State_Of_Tamil_Nadu_on_29_October_2020",
+    "sourceProvider": "Uploaded corpus"
+  }
+]
